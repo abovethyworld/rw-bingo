@@ -11,10 +11,10 @@
 <meta property="og:title" content="Raven's Watch OSRS" />
 <meta property="og:description" content="Fall Bingo 2026 — live boards, points, EHP/EHB and MVP. Nov 14–22." />
 <meta property="og:url" content="https://abovethyworld.github.io/rw-bingo/" />
-<meta property="og:image" content="https://abovethyworld.github.io/rw-bingo/assets/rw-banner.jpg" />
+<meta property="og:image" content="https://abovethyworld.github.io/rw-bingo/assets/branding/rw-banner.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#ff9e1b" />
-<link rel="icon" type="image/png" href="assets/rw-icon.png" />
+<link rel="icon" type="image/png" href="assets/branding/rw-icon.png" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <style>
 :root{
@@ -419,10 +419,10 @@ td.when{white-space:nowrap}
 </head>
 <body>
 <div class="wrap">
-  <div class="banner"><img src="assets/rw-banner.jpg" alt="Raven's Watch banner" /></div>
+  <div class="banner"><img src="assets/branding/rw-banner.jpg" alt="Raven's Watch banner" /></div>
 
   <div class="title-row">
-    <h1><img src="assets/rw-icon.png" alt="" /> Fall Bingo 2026</h1>
+    <h1><img src="assets/branding/rw-icon.png" alt="" /> Fall Bingo 2026</h1>
     <div class="pills">
       <button class="pillbtn" id="rulesBtn">📖 Rules</button>
       <a class="pillbtn" href="proof.html" style="text-decoration:none;display:inline-block">📸 Proof</a>
@@ -609,7 +609,7 @@ td.when{white-space:nowrap}
   </section>
 
   <footer>
-    <img src="assets/rw-icon.png" alt="" />
+    <img src="assets/branding/rw-icon.png" alt="" />
     Raven's Watch · Fall Bingo 2026
     <div style="color:var(--mut);font-weight:700;font-size:12.5px;margin-top:8px">XP, KC, EHP and EHB progress comes from the event's Wise Old Man competition and updates as players update there. Drop tiles and the items table come from the clan's drop log sheet.</div>
   </footer>
@@ -737,21 +737,21 @@ var W = "https://oldschool.runescape.wiki/images/";
 var ICONS = [
  W+"Slayer_cape.png", W+"Sailing_cape.png", W+"Crafting_cape.png", W+"Fishing_cape.png", W+"Runecraft_cape.png", W+"Firemaking_cape.png", W+"Hunter_cape.png",
  W+"Dharok's_helm.png", W+"Abyssal_whip.png", W+"Tome_of_Fire_(empty).png", W+"Crystal_tool_seed.png", W+"Golden_tench.png", W+"Fish_barrel.png", W+"Dragon_cannon_barrel.png",
- "assets/icon-14.png", "assets/icon-15.png", W+"Zenyte_shard.png", W+"Guild_hunter_boots.png", "assets/icon-18.png", W+"Bottled_storm.png", W+"Jeweller's_chisel.png",
- "assets/icon-21.png", "assets/icon-22.png", W+"Dragon_pickaxe.png", "assets/icon-24.png", "assets/icon-25.png", W+"Abyssal_pearls_5.png", "assets/icon-27.png",
- "assets/icon-28.png", W+"Avernic_treads.png", "assets/icon-30.png", "assets/icon-31.png", "assets/icon-32.png", W+"Venator_shard.png", "assets/icon-34.png",
- W+"Enhanced_crystal_weapon_seed.png", W+"Tanzanite_fang.png", "assets/icon-37.png", "assets/icon-38.png", "assets/icon-39.png", "assets/icon-40.png", "assets/icon-41.png",
- W+"Scythe_of_Vitur.png", W+"Araxyte_fang.png", "assets/tfa-logo.png", W+"Osmumten's_fang.png", W+"Dexterous_prayer_scroll.png", W+"Sunfire_fanatic_helm.png", W+"Torva_full_helm.png"
+ "assets/tiles/icon-14.png", "assets/tiles/icon-15.png", W+"Zenyte_shard.png", W+"Guild_hunter_boots.png", "assets/tiles/icon-18.png", W+"Bottled_storm.png", W+"Jeweller's_chisel.png",
+ "assets/tiles/icon-21.png", "assets/tiles/icon-22.png", W+"Dragon_pickaxe.png", "assets/tiles/icon-24.png", "assets/tiles/icon-25.png", W+"Abyssal_pearls_5.png", "assets/tiles/icon-27.png",
+ "assets/tiles/icon-28.png", W+"Avernic_treads.png", "assets/tiles/icon-30.png", "assets/tiles/icon-31.png", "assets/tiles/icon-32.png", W+"Venator_shard.png", "assets/tiles/icon-34.png",
+ W+"Enhanced_crystal_weapon_seed.png", W+"Tanzanite_fang.png", "assets/tiles/icon-37.png", "assets/tiles/icon-38.png", "assets/tiles/icon-39.png", "assets/tiles/icon-40.png", "assets/tiles/icon-41.png",
+ W+"Scythe_of_Vitur.png", W+"Araxyte_fang.png", "assets/branding/tfa-logo.png", W+"Osmumten's_fang.png", W+"Dexterous_prayer_scroll.png", W+"Sunfire_fanatic_helm.png", W+"Torva_full_helm.png"
 ];
 TILES.forEach(function(t, i){ if (ICONS[i]) t.img = ICONS[i]; });
 function M(d, r){ return {d:d, r:r || ""}; }
 function C(d, r){ return {d:d, r:r || "", cap:true}; }
 var TEAMS = [
- { name:"Buying GF", color:"#987cf0", ini:"BG", img:"assets/team-buying-gf.webp", skips:0, done:[],
+ { name:"Buying GF", color:"#987cf0", ini:"BG", img:"assets/teams/team-buying-gf.webp", skips:0, done:[],
    members:[C("Ross","itsachocobo"),C("Elle","nayrune"),M("Maeve","Kiwi1281Iron"),M("MightyHonk"),M("Limp","Sheslimp"),M("Dr. Pearls","Pearls | Dr Tim"),M("Eric","EvilFarore"),M("BoilShad0w5","Boilshadows"),M("Kenna","sunshine4evr"),M("Suga","Ikuradon"),M("Jo","JobeeFe / Jo be safer"),M("Dan","Thaidacar"),M("Taylay","Taylays"),M("Oden","Dredlax"),M("iKronken"),M("Zefy","Zefy Sunless"),M("rōnin","i Ronin"),M("Buf","uBeeez"),M("Nama","Namasar")] },
- { name:"Unpossible", color:"#4cbb80", ini:"U", img:"assets/team-unpossible.webp", skips:0, done:[],
+ { name:"Unpossible", color:"#4cbb80", ini:"U", img:"assets/teams/team-unpossible.webp", skips:0, done:[],
    members:[C("Door Man Nic","Azzyl"),C("Kelsen","Idne"),M("Dake","Dake_st_farm"),M("Chowder","IronClamChow"),M("Lath","Latheon"),M("Nick","Ferric Niko"),M("Donnie","Dontropic"),M("Rob","Its Me Cia"),M("riir"),M("Ami","Amaris Eden"),M("Marcy","Have Marcy"),M("Chris","StrKes"),M("Tydreamt","ni Dream"),M("Raven","Ultimate RVN"),M("Quough"),M("Allie","Hex Bun"),M("MrKulaid"),M("Andy","cutedog jpeg")] },
- { name:"2B for Unpossible GFs", color:"#f28cb1", ini:"2B", img:"assets/team-2b.webp", skips:0, done:[],
+ { name:"2B for Unpossible GFs", color:"#f28cb1", ini:"2B", img:"assets/teams/team-2b.webp", skips:0, done:[],
    members:[C("Aaron","This Hellboy"),C("Cinderbulk"),M("DJRookies","Abg Hunts"),M("Apple Blood"),M("Huge swords"),M("Casval","Casval8"),M("scylla","scyllacybin"),M("Martel","Holy Martel"),M("Bottled Up","Cev"),M("Louie","IronMamba34"),M("Rad","Iron Tomoko"),M("HappyShake","Danni"),M("SPOOSER"),M("HappyTweak","Chris"),M("Potato","Ptaters"),M("ShaolinDildo","Washiiii"),M("Dave","Crab Admiral"),M("Rhombusaurus")] }
 ];
 var CLAIMS = []; /* {item, player, team, source, count} - filled from DROPS below */
@@ -1197,7 +1197,7 @@ function mapFinalCaption(){
 }
 var mapMarkers = [];
 var peopleLayer = null;
-var CC_ICONS = ["assets/cc-buying.png", "assets/cc-unpossible.png", "assets/cc-2b.png"];
+var CC_ICONS = ["assets/teams/cc-buying.png", "assets/teams/cc-unpossible.png", "assets/teams/cc-2b.png"];
 function ccImg(ti){ return CC_ICONS[ti] ? '<img class="cc-ico" src="' + CC_ICONS[ti] + '" alt="">' : ''; }
 function ccImgFor(name){ for (var i = 0; i < TEAMS.length; i++) if (TEAMS[i].name.toLowerCase() === String(name).toLowerCase()) return ccImg(i); return ''; }
 function teamSpan(name){ for (var i = 0; i < TEAMS.length; i++) if (TEAMS[i].name.toLowerCase() === String(name).toLowerCase()) return '<span style="color:' + TEAMS[i].color + ';font-weight:800">' + esc(TEAMS[i].name) + '</span>'; return esc(name); }
@@ -1461,7 +1461,7 @@ function initMap(){
   // image aligned to game coordinates at exactly 1px per game tile:
   // x 1024..3968, y 2112..4160. (The live tile service's zoomed-out
   // renders are stale — Varlamore and the Sailing seas are missing.)
-  L.imageOverlay('assets/gielinor-sailing.jpg', [[8640, 1024], [10688, 3968]], { className: 'map-dim',
+  L.imageOverlay('assets/maps/gielinor-sailing.jpg', [[8640, 1024], [10688, 3968]], { className: 'map-dim',
     attribution: 'Map © <a href="https://oldschool.runescape.wiki" target="_blank" rel="noopener">OSRS Wiki</a> contributors'
   }).addTo(progMap);
   (function(){ var el = document.getElementById("map"); var w = (el && el.clientWidth) || 1200; var z = Math.ceil(Math.log2(Math.max(w, 320) / 2944) / 0.25) * 0.25; progMap.setView([9664, 2496], Math.max(-2, Math.min(2, z))); })();
@@ -2365,7 +2365,7 @@ function pollData(){
      open page never sits frozen on replay state while new data lands. */
   if (tlActive && !tlPlaying && tlPos >= tlMax()) tlExit();
   if (tlActive) return;
-  fetch("data.json?x=" + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+  fetch("data/data.json?x=" + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
     if (!d) return;
     var hadShots = SHOTS.length;
     if (d.SHOTS) SHOTS = d.SHOTS;

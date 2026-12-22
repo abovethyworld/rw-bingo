@@ -66,7 +66,7 @@ function openShot(e,src){
   shotBoxEl.hidden=false;
 }
 var _upd=null, _loaded=false;
-function load(){fetch("data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
+function load(){fetch("data/data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
   if(_upd&&d.UPDATED===_upd)return; _upd=d.UPDATED; _loaded=true;
   var shots=(d.SHOTS||[]).slice().sort(function(a,b){return b.t-a.t;});
   var claimImgs={}; (d.DROPS.claims||[]).forEach(function(c){if(c.img)claimImgs[c.img]=1;});

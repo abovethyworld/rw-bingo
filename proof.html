@@ -166,7 +166,7 @@ function buildBar(){
   q.addEventListener("input",function(){curQ=norm(q.value);render();});
 }
 var _upd=null;
-function load(){fetch("data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){if(_upd&&d.UPDATED===_upd)return;_upd=d.UPDATED;DATA=d;buildBar();render();}).catch(function(e){if(!_upd)document.getElementById("app").textContent="Could not load data.json — "+e;});}
+function load(){fetch("data/data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){if(_upd&&d.UPDATED===_upd)return;_upd=d.UPDATED;DATA=d;buildBar();render();}).catch(function(e){if(!_upd)document.getElementById("app").textContent="Could not load data.json — "+e;});}
 load(); setInterval(load,120000);
 </script>
 </body>
