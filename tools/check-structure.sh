@@ -13,6 +13,11 @@ while IFS= read -r f; do
     index.html|mine.html|proof.html|README.md|FEATURES.md|.gitignore) ;;
     tools/check-structure.sh|tools/check-paths.py) ;;
     data/data.json) ;;
+    # Published-contract copies for the rw-bingo-react bundle
+    # (see FEATURES.md, "Published contract"): root data.json and the
+    # old team/tile icon paths directly under assets/.
+    data.json) ;;
+    assets/cc-*.png|assets/team-*.webp|assets/icon-*.png|assets/tfa-logo.png) ;;
     assets/branding/*|assets/teams/*|assets/tiles/*|assets/maps/*) ;;
     assets/items/*) ;;
     assets/shots/*) ;;  # includes assets/shots/thumb/

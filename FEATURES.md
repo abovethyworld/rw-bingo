@@ -14,8 +14,18 @@ serves the repo as-is from the `main` root.
 ## Trunk
 
 The frame everything hangs on. GitHub Pages serves this repo from the
-root of `main`, so the three pages keep root homes — moving them would
-change the served site, which this pass does not do.
+root of `main`, so the three pages keep root homes.
+
+Correction (2026-12-23): an earlier version of this index said the
+organization pass would not move files because that "would change the
+served site". That was wrong. The pass itself (commit `c7da9d8`) did
+move files: `data.json` went into `data/`, and the art went into
+`assets/teams/`, `assets/tiles/` and `assets/branding/`. The pages in
+this repo were updated to the new paths, but the successor app in the
+`rw-bingo-react` repo still loads the old paths, so its data fetch
+broke. The old paths are restored as copies (see Published contract
+below); the copies, not a move back, are the fix, so both path sets
+work.
 
 - `index.html` — the entry page and redirect (`rw-moved` script at the
   top of all three pages sends visitors to the successor site unless
@@ -24,6 +34,29 @@ change the served site, which this pass does not do.
   players, drops, screenshots (`UPDATED`, `SHEET`, `DROPS`, `LEVELUPS`,
   `BOSSKC`, `TIMELINE`, `PEOPLE`, `FLAGS`, `TILESTATS`, `HIST`, `HEAT`,
   `SHOTS`, `GAPS`).
+- `data.json` — a copy of `data/data.json` at the repo root. It is
+  part of the published contract below, not a second home for the data:
+  `data/data.json` stays the canonical copy, and the root copy must be
+  refreshed whenever it changes.
+
+## Published contract (do not move)
+
+The compiled bundle served from the `rw-bingo-react` repo fetches from
+this repo at fixed, old paths:
+
+- `data.json` (repo root)
+- `assets/cc-2b.png`, `assets/cc-buying.png`, `assets/cc-unpossible.png`
+- `assets/team-2b.webp`, `assets/team-buying-gf.webp`,
+  `assets/team-unpossible.webp`
+- `assets/icon-*.png` (the 18 tile icons)
+- `assets/tfa-logo.png`
+
+Copies of the canonical files in `data/`, `assets/teams/`,
+`assets/tiles/` and `assets/branding/` sit at those paths for that
+reason. These root paths are a published contract for the react app.
+They must not move again, and the copies must not be removed, without
+updating the react app first and verifying its bundle no longer uses
+them.
 - `README.md` — what this is and how to run the checks.
 - `FEATURES.md` — this index.
 - `tools/` — the guards: `check-structure.sh` (this map, enforced) and
