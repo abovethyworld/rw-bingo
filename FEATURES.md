@@ -63,13 +63,17 @@ to the tracker.
   `data/data.json` and the tracker's inlined fallback data.
 - `assets/maps/` — `gielinor-sailing.jpg`, the map image the tracker's
   sailing overlay is pinned to.
-- `assets/shots/` — the screenshot collection: 214 full screenshots plus
-  their 214 thumbnails under `assets/shots/thumb/`, one home for the
-  whole collection. Stored as files in this repo (about 175 MB) — that
-  is how the event ran, and it is kept as-is: some files are not
-  referenced by the pages or the data file (duplicate captures and
-  shots never logged), and their URLs were shared while the event ran,
-  so the whole collection stays put as the event record.
+- `assets/shots/` — the screenshot collection: 160 full screenshots plus
+  156 thumbnails under `assets/shots/thumb/`, one home for the whole
+  collection. Stored as files in this repo (about 161 MB) — that is how
+  the event ran, and it is kept as the event record: some files are not
+  referenced by the pages or the data file (shots never logged), and
+  their URLs were shared while the event ran. Identical-content
+  duplicates are the one exception: on 2026-12-23 an md5 scan found 110
+  duplicate groups (222 files); in each group the referenced copy, or
+  where none was referenced the plainest name, stayed here as the one
+  canonical copy, and the 112 unreferenced duplicates were boxed (see
+  The Box).
 
 ## The Box
 
@@ -79,6 +83,11 @@ Dead material is boxed, never deleted: branch
 
 - `assets/items/pages.png` — item icon no page and no data entry ever
   referenced. Boxed 2026-12-22.
+- 112 duplicate proof screenshots under `assets/shots/` and
+  `assets/shots/thumb/` — identical-content copies (110 md5 groups) of a
+  canonical screenshot that stays on `main`; each boxed file was checked
+  by basename against every tracked text file and is referenced by none.
+  Boxed 2026-12-23, listed individually in that branch's `BOX.md`.
 
 ## Checks
 
