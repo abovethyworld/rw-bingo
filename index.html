@@ -1726,7 +1726,7 @@ function picksForTile(ti, tile, idx){
     var key = String(cn).toLowerCase();
     var drops = claimCount[key] || 0, gain = gainOf[key] || 0;
     var share = tot > 0 ? gain / tot : 0;
-    /* Ranking (Gavin + Claude agreement, Nov 15): work on this tile first
+    /* Ranking (the owner + Claude agreement, Nov 15): work on this tile first
        (drops logged, then KC/XP gained on it), overall EHB as tiebreak. */
     var score = drops * 1000000 + share * 100000 + Math.min(gain, 99999) * 0.001 + p.ehb * 100 + p.ehp;
     var why;
